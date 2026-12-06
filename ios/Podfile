@@ -1,5 +1,5 @@
 # Minimum iOS version
-platform :ios, '13.0'
+platform :ios, '15.0'
 
 # Disable CocoaPods analytics (improves Flutter build speed)
 ENV['COCOAPODS_DISABLE_STATS'] = 'true'

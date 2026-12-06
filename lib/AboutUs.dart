@@ -1,5 +1,5 @@
 import "package:flutter/material.dart";
-import 'package:material_design_icons_flutter/material_design_icons_flutter.dart';
+import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import 'utils/SizeConfig.dart';
@@ -58,7 +58,7 @@ class _AboutUsState extends State<AboutUs> {
                 Column(
                   children: <Widget>[
                     ListTile(
-                      leading:  Icon(MdiIcons.youtube, color: Colors.red),
+                      leading:  FaIcon(FontAwesomeIcons.youtube, color: Colors.red),
                       title: Text(
                         "Search on YouTube",
                         style: Theme.of(context).textTheme.bodyMedium,
@@ -78,7 +78,7 @@ class _AboutUsState extends State<AboutUs> {
                     const Divider(),
                     ListTile(
                       leading:
-                           Icon(MdiIcons.instagram, color: Colors.indigo),
+                           FaIcon(FontAwesomeIcons.instagram, color: Colors.indigo),
                       title: Text(
                         "Message Me on Instagram",
                         style: Theme.of(context).textTheme.bodyMedium,
@@ -87,7 +87,7 @@ class _AboutUsState extends State<AboutUs> {
                         "Get New !deas & Online Business Opportunity for Free.",
                         style: Theme.of(context).textTheme.bodySmall,
                       ),
-                      trailing: Icon(MdiIcons.openInApp,
+                      trailing: Icon(Icons.open_in_new,
                           color: Theme.of(context).primaryIconTheme.color),
                       onTap: () {
                         launchUrl(Uri.parse(instagramURL));
@@ -98,7 +98,7 @@ class _AboutUsState extends State<AboutUs> {
                     const Divider(),
                     ListTile(
                       leading:
-                           Icon(MdiIcons.facebook, color: Colors.blue),
+                           FaIcon(FontAwesomeIcons.facebook, color: Colors.blue),
                       title: Text(
                         "Like Me on Facebook",
                         style: Theme.of(context).textTheme.bodyMedium,
@@ -107,7 +107,7 @@ class _AboutUsState extends State<AboutUs> {
                         "Like Our Page & Stay Updated with Our New App Releases",
                         style: Theme.of(context).textTheme.bodySmall,
                       ),
-                      trailing: Icon(MdiIcons.thumbUp,
+                      trailing: Icon(Icons.thumb_up,
                           color: Theme.of(context).primaryIconTheme.color),
                       onTap: () {
                         launchUrl(Uri.parse(fbPageURL));
@@ -118,7 +118,7 @@ class _AboutUsState extends State<AboutUs> {
                     const Divider(),
                     ListTile(
                         leading:
-                             Icon(MdiIcons.twitter, color: Colors.cyan),
+                             FaIcon(FontAwesomeIcons.twitter, color: Colors.cyan),
                         title: Text(
                           "Follow Me on Twitter",
                           style: Theme.of(context).textTheme.bodyMedium,

@@ -19,10 +19,15 @@ import 'StatusList.dart';
 import 'utils/SizeConfig.dart';
 
 void main() {
-  runApp(MyApp());
+  // MUST be the first call — initialises platform channels. Plugins like
+  // google_mobile_ads and app_tracking_transparency will crash on launch in
+  // release mode on real iOS devices without this.
+  WidgetsFlutterBinding.ensureInitialized();
+  runApp(const MyApp());
 }
 
 class MyApp extends StatelessWidget {
+  const MyApp({super.key});
   // This widget is the root of your application.
   @override
   Widget build(BuildContext context) {
